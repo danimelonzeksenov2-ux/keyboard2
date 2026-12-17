@@ -127,4 +127,4 @@ jobs:
         run: gh release create v${{ github.run_number }}-${{ github.run_attempt }} keyboard/build/outputs/apk/debug/keyboard-debug.apk --title APK --notes APK
         env:
           GH_TOKEN: ${{ github.token }}
-concurrency: 
+          
